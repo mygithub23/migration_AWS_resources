@@ -1,0 +1,44 @@
+{
+  "source_account": {
+    "profile": "source-account",
+    "region": "us-east-1",
+    "account_id": ""
+  },
+  "target_account": {
+    "profile": "target-account",
+    "region": "us-east-1",
+    "account_id": ""
+  },
+  "s3_bucket_for_artifacts": {
+    "source": "migration-artifacts-source",
+    "target": "migration-artifacts-target"
+  },
+  "resources": {
+    "lambda": {
+      "enabled": true,
+      "function_names": []
+    },
+    "glue": {
+      "enabled": true,
+      "job_names": [],
+      "database_names": []
+    },
+    "sqs": {
+      "enabled": true,
+      "queue_names": []
+    },
+    "sns": {
+      "enabled": true,
+      "topic_names": []
+    }
+  },
+  "migration_options": {
+    "dry_run": true,
+    "backup_enabled": true,
+    "tags": {
+      "MigratedFrom": "source-account",
+      "MigrationDate": "",
+      "ManagedBy": "terraform"
+    }
+  }
+}
